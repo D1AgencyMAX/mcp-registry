@@ -1,0 +1,16 @@
+name: claimdone
+type: remote
+meta:
+  category: productivity
+  tags:
+    - legal
+    - documents
+    - australia
+    - remote
+about:
+  title: Claim Done
+  description: Australian legal documents drafted from a person's answers for a flat fee, such as letters of demand, tribunal applications and consumer claims. Match a problem to a document, start it, answer its questions and get a checkout link. Not a law firm.
+  icon: https://www.google.com/s2/favicons?domain=claimdone.com.au&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://claimdone.com.au/mcp
